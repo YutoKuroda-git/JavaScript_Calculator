@@ -1,0 +1,64 @@
+
+.calculater-container {
+    /* border: solid 1px black; */
+    width: auto;
+    height:auto;
+}
+
+.display-content {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+.calculater-buttons {
+    /* border: solid 1px green; */
+    display: flex;
+    justify-content: center;
+}
+
+#display {
+    width: 408px;
+    height: 30px;
+    background-color: rgb(31, 30, 30);
+    color: white;
+    font-size: 25px;
+    text-align: end;
+    border-radius: 2px;
+    border: none;
+}
+
+.btn-number {
+    width: 100px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.btn-operator {
+    width: 100px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.btn-decimal {
+    width: 100px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.btn-equals {
+    width: 205px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.btn-clear {
+    width: 205px;
+    height: 30px;
+    font-size: 20px;
+}
+
+.btn-clicked {
+  border: solid 2px #1e90ff;
+  border-radius: 2px;
+}
